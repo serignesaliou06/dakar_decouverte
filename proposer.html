@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un lieu – Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="flex min-h-screen flex-col bg-stone-50 text-slate-800">
+  <header class="bg-teal-900 text-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+      <a href="index.html" class="font-serif text-xl font-bold hover:text-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Dakar Découverte</a>
+      <nav class="flex flex-wrap gap-1 text-sm font-medium">
+        <a href="index.html" class="rounded-md px-3 py-2  hover:bg-teal-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Accueil</a>
+        <a href="lieux.html" class="rounded-md px-3 py-2  hover:bg-teal-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Les lieux</a>
+        <a href="proposer.html" class="rounded-md px-3 py-2 bg-teal-800 hover:bg-teal-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Proposer un lieu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto w-full max-w-2xl flex-1 px-4 py-10">
+    <h1 class="font-serif text-3xl font-bold text-teal-950">Proposer un lieu</h1>
+    <p class="mt-2 text-slate-600">Les champs marqués d'une étoile sont obligatoires.</p>
+
+    <form action="#" method="post" class="mt-8 flex flex-col gap-5 rounded-xl border border-stone-200 bg-white p-6">
+      <div>
+        <label for="nom" class="font-semibold text-teal-900">Nom du lieu *</label>
+        <input id="nom" name="nom" type="text" required class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30">
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div>
+          <label for="categorie" class="font-semibold text-teal-900">Catégorie *</label>
+          <select id="categorie" name="categorie" required class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30">
+            <option value="">Choisir…</option><option value="Culture">Culture</option><option value="Nature">Nature</option><option value="Loisirs">Loisirs</option><option value="Restauration">Restauration</option>
+          </select>
+        </div>
+        <div>
+          <label for="adresse" class="font-semibold text-teal-900">Adresse ou zone *</label>
+          <input id="adresse" name="adresse" type="text" required class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30">
+        </div>
+      </div>
+
+      <div>
+        <label for="description" class="font-semibold text-teal-900">Description *</label>
+        <textarea id="description" name="description" rows="5" required class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30"></textarea>
+      </div>
+
+      <div>
+        <label for="image" class="font-semibold text-teal-900">Adresse de l'image (facultatif)</label>
+        <input id="image" name="image" type="url" placeholder="https://…" class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30">
+      </div>
+
+      <div>
+        <label for="horaires" class="font-semibold text-teal-900">Horaires ou indication *</label>
+        <input id="horaires" name="horaires" type="text" required class="mt-1 w-full rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/30">
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <button type="submit" class="rounded-md bg-teal-800 px-5 py-3 font-semibold text-white hover:bg-teal-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Envoyer la proposition</button>
+        <a href="lieux.html" class="rounded-md border border-slate-300 px-5 py-3 font-semibold hover:bg-stone-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">Annuler</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="mt-12 bg-teal-950 text-teal-100">
+    <div class="mx-auto max-w-6xl px-4 py-6 text-sm">
+      Dakar Découverte – TP Tailwind CSS, décembre 2026
+    </div>
+  </footer>
+</body>
+</html>
